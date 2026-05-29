@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FolioGPT: Shakespearean Next-Word Predictor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=IM+Fell+English:ital@0;1&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}">
+    <link rel="icon" href="{{ url_for('static', filename='assets/favicon.ico') }}">
+</head>
+
+<body>
+    <!-- Background scanline effects -->
+    <div class="cyber-grid"></div>
+    <div class="cyber-scanlines"></div>
+    <div class="neon-orb orb-magenta"></div>
+    <div class="neon-orb orb-cyan"></div>
+
+    <header class="cyber-navbar">
+        <div class="cyber-logo">
+            <span class="glitch" data-text="FolioGPT">FolioGPT</span>
+            <span class="status-indicator">FOLIO: ACTIVE</span>
+        </div>
+        <div class="cyber-nav-links">
+            <a href="#matrix">ARCHITECTURES</a>
+            <a href="#benchmarks">CORE BENCHMARKS</a>
+        </div>
+    </header>
+
+    <main class="hero-container">
+        <section class="cyber-hero">
+            <div class="hero-content">
+                <div class="pre-heading">The 1623 Literary Compiler</div>
+                <h1>SHAKESPEAREAN <br><span>NEXT-WORD</span> PREDICTOR</h1>
+                <p>A regularized NLP system fine-tuned on pre-trained generative transformers and training stacked
+                    convolutional/recurrent networks on the Complete Works of Shakespeare.</p>
+                <div class="hero-action">
+                    <a href="/dashboard" class="cyber-btn">
+                        <span class="btn-glow"></span>
+                        <span class="btn-content">LAUNCH SCROLL [ENTER]</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-hud">
+                <div class="hud-panel">
+                    <div class="hud-header">CORPUS DIAGNOSTICS</div>
+                    <div class="hud-body">
+                        <div class="hud-metric">
+                            <span class="label">VOCABULARY SIZE</span>
+                            <span class="value cyan">~12,500 Unique Words</span>
+                        </div>
+                        <div class="hud-metric">
+                            <span class="label">TOTAL CORPUS SIZE</span>
+                            <span class="value magenta">~202,000 Word Tokens</span>
+                        </div>
+                        <div class="hud-metric">
+                            <span class="label">SOURCE PLAYS (EXCERPTS)</span>
+                            <span class="value yellow">Hamlet, Macbeth, Julius Caesar & King Lear</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="matrix" class="matrix-section">
+            <h2 class="section-title">NEURAL MATRIX ARCHITECTURES</h2>
+            <div class="grid-container">
+                <div class="matrix-card">
+                    <div class="card-glow"></div>
+                    <h3>LSTM</h3>
+                    <p>Double-layered LSTM with dropout regularization (0.4) and L2 kernel constraints to generalize
+                        over context.</p>
+                    <span class="tag tag-purple">LSTM NETWORK</span>
+                </div>
+                <div class="matrix-card">
+                    <div class="card-glow"></div>
+                    <h3>GRU</h3>
+                    <p>Regularized GRU pipeline optimizing gate memory constraints for rapid Shakespearean sequence
+                        matching.</p>
+                    <span class="tag tag-magenta">GRU NETWORK</span>
+                </div>
+                <div class="matrix-card">
+                    <div class="card-glow"></div>
+                    <h3>1D Convolutional CNN</h3>
+                    <p>1D Convolutional layers utilizing strict sequence-masked filter matrices to block future
+                        token leakages.</p>
+                    <span class="tag tag-cyan">CONVOLUTIONAL</span>
+                </div>
+                <div class="matrix-card transformer-card">
+                    <div class="card-glow"></div>
+                    <h3>DISTILGPT2</h3>
+                    <p>HuggingFace generative language transformer fine-tuned to capture the entire literary voice of
+                        Shakespeare.</p>
+                    <span class="tag tag-yellow">SOTA TRANSFORMER</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="benchmarks" class="benchmarks-section">
+            <h2 class="section-title">MULTI-PLAY LITERARY BENCHMARK MATRIX</h2>
+            <div class="benchmarks-hud">
+                <div class="benchmark-hud-panel">
+                    <div class="panel-header">DIAGNOSTIC SCORES: TOP-1 VS TOP-5</div>
+                    <div class="benchmark-columns">
+
+                        <!-- DistilGPT2 -->
+                        <div class="hud-stat-box flex-column">
+                            <div class="hud-stat-header">
+                                <span class="model-name">DistilGPT2 (Transformer SOTA)</span>
+                                <span class="stat-value yellow">Top-1: 36.0% | Top-5: 60.3%</span>
+                            </div>
+                            <div class="stat-progress-container">
+                                <div class="stat-progress">
+                                    <div class="bar bar-yellow" style="width: 36.0%;"></div>
+                                </div>
+                                <div class="stat-progress">
+                                    <div class="bar bar-cyan" style="width: 60.3%;"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 1D Convolutional CNN -->
+                        <div class="hud-stat-box flex-column">
+                            <div class="hud-stat-header">
+                                <span class="model-name">1D Convolutional CNN (Baseline)</span>
+                                <span class="stat-value cyan">Top-1: 8.2% | Top-5: 21.2%</span>
+                            </div>
+                            <div class="stat-progress-container">
+                                <div class="stat-progress">
+                                    <div class="bar bar-cyan" style="width: 8.2%;"></div>
+                                </div>
+                                <div class="stat-progress">
+                                    <div class="bar bar-magenta" style="width: 21.2%;"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- GRU -->
+                        <div class="hud-stat-box flex-column">
+                            <div class="hud-stat-header">
+                                <span class="model-name">GRU Model (Stacked Recurrent)</span>
+                                <span class="stat-value magenta">Top-1: 9.9% | Top-5: 23.7%</span>
+                            </div>
+                            <div class="stat-progress-container">
+                                <div class="stat-progress">
+                                    <div class="bar bar-magenta" style="width: 9.9%;"></div>
+                                </div>
+                                <div class="stat-progress">
+                                    <div class="bar bar-purple" style="width: 23.7%;"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- LSTM -->
+                        <div class="hud-stat-box flex-column">
+                            <div class="hud-stat-header">
+                                <span class="model-name">LSTM Model (Stacked Recurrent)</span>
+                                <span class="stat-value purple">Top-1: 7.6% | Top-5: 20.1%</span>
+                            </div>
+                            <div class="stat-progress-container">
+                                <div class="stat-progress">
+                                    <div class="bar bar-purple" style="width: 7.6%;"></div>
+                                </div>
+                                <div class="stat-progress">
+                                    <div class="bar bar-yellow" style="width: 20.1%;"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="cyber-footer">
+        <span>FolioGPT v1.2.0</span>
+        <span class="bullet">•</span>
+        <span>Built with Keras, PyTorch, & Generative Transformers</span>
+        <span class="bullet">•</span>
+        <a href="/dashboard" class="footer-link">ENTER SCROLL TERMINAL →</a>
+    </footer>
+</body>
+
+</html>

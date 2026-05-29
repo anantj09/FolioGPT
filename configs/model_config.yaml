@@ -1,0 +1,19 @@
+embedding_dim: 100
+
+lstm:
+  units_1: 150
+  units_2: 100
+  dropout: 0.2
+
+gru:
+  units_1: 150
+  units_2: 100
+  dropout: 0.2
+
+cnn_text:
+  filters: 128
+  kernel_size: 3
+  dropout: 0.2
+
+distilgpt2:
+  model_name: "distilgpt2"

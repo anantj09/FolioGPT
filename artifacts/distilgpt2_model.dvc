@@ -1,0 +1,6 @@
+outs:
+- md5: 443bed04e673acb37bd980285e16055d.dir
+  size: 331021916
+  nfiles: 8
+  hash: md5
+  path: distilgpt2_model

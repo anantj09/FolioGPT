@@ -1,0 +1,25 @@
+.git
+.gitignore
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.env
+venv
+env
+.ipynb_checkpoints
+
+# Large & Non-production folders
+notebooks/
+logs/
+tmp/
+artifacts/checkpoints/
+distilgpt2_checkpoints/
+experiments/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.pytest_cache/

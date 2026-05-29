@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FolioGPT: Predictor Terminal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=IM+Fell+English:ital@0;1&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+    <link rel="icon" href="{{ url_for('static', filename='assets/favicon.ico') }}">
+</head>
+
+<body>
+    <div class="cyber-grid"></div>
+    <div class="cyber-scanlines"></div>
+
+    <header class="dashboard-navbar">
+        <a href="/" class="nav-back">FolioGPT</a>
+        <div class="terminal-title">Core Predictor Terminal</div>
+        <div class="terminal-status">ONLINE - GPU ACCELERATION ACTIVE</div>
+    </header>
+
+    <main class="dashboard-container">
+        <div class="playground-layout">
+            <!-- Input Area -->
+            <section class="control-panel">
+                <div class="hud-panel">
+                    <div class="hud-header">INPUT SHAKESPEAREAN PROMPT</div>
+                    <div class="hud-body">
+                        <form id="prediction-form" class="cyber-form">
+                            <div class="form-group">
+                                <label for="prompt-text">LITERARY PROMPT CONTEXT</label>
+                                <textarea id="prompt-text" name="prompt"
+                                    placeholder="Type prompt context (e.g., 'To be or not to be')...."
+                                    required></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="model-selector">SELECT NEURAL NETWORK TYPE</label>
+                                <select id="model-selector" name="model_type">
+                                    <option value="GRU" selected>GRU (Stacked Recurrent)</option>
+                                    <option value="LSTM">LSTM (Stacked Recurrent)</option>
+                                    <option value="CNN">1D Convolutional CNN (Baseline)</option>
+                                    <option value="DistilGPT2">DistilGPT2 (Transformer SOTA)</option>
+                                </select>
+                            </div>
+
+                            <button type="submit" class="cyber-submit-btn">
+                                <span class="submit-glow"></span>
+                                <span class="submit-content">PREDICT NEXT WORD</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Output/Readouts Area -->
+            <section class="readout-panel">
+                <!-- Large Predicted Word Display -->
+                <div class="hud-panel prediction-panel">
+                    <div class="hud-header">FolioGPT: Predicted Token Out</div>
+                    <div class="hud-body prediction-body">
+                        <div id="prediction-display" class="predicted-word">
+                            <span class="placeholder-text">[WAITING INPUT]</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stats: Top Candidates and Latency -->
+                <div class="readout-grid">
+                    <div class="hud-panel">
+                        <div class="hud-header">DISTRIBUTION PROBABILITIES</div>
+                        <div id="candidates-container" class="hud-body candidate-body">
+                            <div class="no-data">Distribution empty. Submit prompt.</div>
+                        </div>
+                    </div>
+
+                    <div class="hud-panel">
+                        <div class="hud-header">INFERENCE SPEED</div>
+                        <div class="hud-body latency-body">
+                            <div class="latency-circle">
+                                <div id="latency-display" class="latency-value">0<span class="ms-unit">ms</span></div>
+                            </div>
+                            <div class="latency-label">TOKEN GENERATION TIME</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI Insights Panel -->
+                <div class="hud-panel insights-panel">
+                    <div class="hud-header">FolioGPT: Architectural AI Insights</div>
+                    <div id="insights-display" class="hud-body insights-body">
+                        <p class="placeholder-text">Select a model architecture and submit to fetch custom NLP
+                            co-processing insights.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="cyber-footer">
+        <a href="/" class="footer-link">← RETURN HOME</a>
+        <span class="bullet">•</span>
+        <span>FolioGPT v1.2.0</span>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+</body>
+
+</html>

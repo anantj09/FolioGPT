@@ -1,0 +1,17 @@
+batch_size: 64
+epochs: 40
+validation_split: 0.2
+optimizer: "adam"
+loss: "sparse_categorical_crossentropy"
+metrics:
+  - "sparse_categorical_accuracy"
+
+early_stopping:
+  patience: 5
+  threshold: 0.01
+
+distilgpt2_training:
+  learning_rate: 0.00005
+  epochs: 5
+  batch_size: 4
+  weight_decay: 0.01

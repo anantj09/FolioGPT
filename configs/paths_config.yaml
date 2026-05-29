@@ -1,0 +1,7 @@
+data_dir: data/
+artifacts_dir: artifacts/
+models_dir: artifacts/models/
+tokenizer_dir: artifacts/tokenizer/
+plots_dir: artifacts/plots/
+logs_dir: logs/
+transformer_model_dir: artifacts/distilgpt2_model/

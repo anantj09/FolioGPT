@@ -1,0 +1,6 @@
+[core]
+    remote = origin
+['remote "myremote"']
+    url = gdrive://https://drive.google.com/drive/u/1/folders/1W95VqaY2aoEH_bY1cH4dFnG4JB01r2u1
+['remote "origin"']
+    url = https://dagshub.com/anantj09/FolioGPT.dvc
