@@ -35,17 +35,16 @@
                             <div class="form-group">
                                 <label for="prompt-text">LITERARY PROMPT CONTEXT</label>
                                 <textarea id="prompt-text" name="prompt"
-                                    placeholder="Type prompt context (e.g., 'To be or not to be')...."
-                                    required></textarea>
+                                    placeholder="Type prompt context (e.g., 'To be or not to')...." required></textarea>
                             </div>
 
                             <div class="form-group">
                                 <label for="model-selector">SELECT NEURAL NETWORK TYPE</label>
                                 <select id="model-selector" name="model_type">
-                                    <option value="GRU" selected>GRU (Stacked Recurrent)</option>
+                                    <option value="DistilGPT2" selected>DistilGPT2 (Transformer SOTA)</option>
+                                    <option value="GRU">GRU (Stacked Recurrent)</option>
                                     <option value="LSTM">LSTM (Stacked Recurrent)</option>
                                     <option value="CNN">1D Convolutional CNN (Baseline)</option>
-                                    <option value="DistilGPT2">DistilGPT2 (Transformer SOTA)</option>
                                 </select>
                             </div>
 
